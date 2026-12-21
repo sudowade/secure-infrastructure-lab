@@ -14,7 +14,7 @@ The environment uses two separate virtual network interfaces to distinguish exte
 
 Two network types are used:
 
-### NAT Network
+### NAT
 
 Provides outbound connectivity for system updates and package installation.
 
@@ -29,7 +29,7 @@ Internal server communication and administrative access use the Host-only networ
 ```mermaid
 flowchart TB
     Internet((Internet))
-    NAT[NAT Network<br/>10.0.2.0/24]
+    NAT[NAT<br/>10.0.2.0/24]
     HOST[Host-only Network<br/>192.168.56.0/24]
 
     K[Kali Linux<br/>192.168.56.7]
